@@ -1,0 +1,69 @@
+<div class="page-container">
+  <div class="header-row">
+    <h2>Teacher Management</h2>
+    <button class="btn btn-add" (click)="toggleForm()">+ Add Teacher</button>
+  </div>
+
+  <!-- Form to add a teacher -->
+  <div *ngIf="isFormVisible" class="form-container">
+    <h3>Add New Teacher</h3>
+    <form (ngSubmit)="onSubmit()">
+      <div class="form-group">
+        <label for="name">Name:</label>
+        <input type="text" id="name" [(ngModel)]="teacher.name" name="name" required placeholder="Enter teacher name" />
+      </div>
+      <div class="form-actions">
+        <button type="submit" class="btn btn-submit">Submit</button>
+        <button type="button" class="btn btn-cancel" (click)="toggleForm()">Cancel</button>
+      </div>
+    </form>
+  </div>
+
+  <!-- Teachers Table -->
+  <div class="table-wrapper">
+    <table>
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>Teacher Name</th>
+          <th>Students</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr *ngFor="let teacher of teachers; let i = index">
+          <td>{{ i + 1 }}</td>
+          <td><strong>{{ teacher.name }}</strong></td>
+          <td>
+            <table class="student-table" *ngIf="teacher.student && teacher.student.length > 0">
+              <thead>
+                <tr>
+                  <th>Student Name</th>
+                  <th>Action</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr *ngFor="let student of teacher.student">
+                  <td>{{ student.name }}</td>
+                  <td>
+                    <button class="btn btn-delete" (click)="Delete(student.id !)">Delete</button>
+                    
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+            <span *ngIf="!teacher.student || teacher.student.length === 0" class="no-students">No students</span>
+          </td>
+          <td>
+            <button class="btn btn-delete" (click)="DeleteTeacher(teacher.id !)">Delete</button>
+            <button class="btn btn-edit" (click)="editTeacher(teacher)">Edit</button>
+          </td>
+        </tr>
+        <tr *ngIf="teachers.length === 0">
+          <td colspan="4" class="no-data">No teachers found.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+

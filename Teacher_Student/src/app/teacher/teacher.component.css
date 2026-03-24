@@ -1,0 +1,268 @@
+.page-container {
+  max-width: 900px;
+  margin: 30px auto;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  padding: 0 16px;
+}
+
+.header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.header-row h2 {
+  margin: 0;
+  color: #333;
+}
+
+/* Buttons */
+.btn {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: background-color 0.2s ease;
+}
+
+.btn-add {
+  background-color: #4CAF50;
+  color: white;
+}
+
+.btn-add:hover {
+  background-color: #43A047;
+}
+
+.btn-submit {
+  background-color: #1976D2;
+  color: white;
+}
+
+.btn-submit:hover {
+  background-color: #1565C0;
+}
+
+.btn-cancel {
+  background-color: #9E9E9E;
+  color: white;
+}
+
+.btn-cancel:hover {
+  background-color: #757575;
+}
+
+.btn-delete {
+  background-color: #e53935;
+  color: white;
+  padding: 5px 12px;
+  font-size: 13px;
+}
+
+.btn-delete:hover {
+  background-color: #c62828;
+}
+
+.btn-edit {
+  background-color: #FB8C00;
+  color: white;
+  padding: 5px 12px;
+  font-size: 13px;
+  margin-left: 6px;
+}
+
+.btn-edit:hover {
+  background-color: #E65100;
+}
+
+/* Form */
+.form-container {
+  background-color: #f9f9f9;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 24px;
+}
+
+.form-container h3 {
+  margin-top: 0;
+  color: #444;
+}
+
+.form-group {
+  margin-bottom: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.form-group label {
+  font-weight: 600;
+  color: #555;
+}
+
+.form-group input {
+  padding: 8px 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.form-group input:focus {
+  border-color: #1976D2;
+}
+
+.form-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+/* Main Table */
+.table-wrapper {
+  overflow-x: auto;
+  border-radius: 10px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+  border: 1px solid #e0e0e0;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #fff;
+}
+
+thead tr {
+  background: linear-gradient(135deg, #1976D2, #1565C0);
+  color: white;
+}
+
+thead th {
+  padding: 14px 18px;
+  text-align: left;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.4px;
+  text-transform: uppercase;
+  border-bottom: 2px solid #1565C0;
+}
+
+thead th:first-child {
+  border-radius: 10px 0 0 0;
+}
+
+thead th:last-child {
+  border-radius: 0 10px 0 0;
+}
+
+tbody tr {
+  border-bottom: 1px solid #eee;
+  transition: background-color 0.15s;
+}
+
+tbody tr:last-child {
+  border-bottom: none;
+}
+
+tbody tr:nth-child(even) {
+  background-color: #f8fbff;
+}
+
+tbody tr:hover {
+  background-color: #e8f4fd;
+}
+
+tbody td {
+  padding: 14px 18px;
+  font-size: 14px;
+  color: #333;
+  vertical-align: middle;
+}
+
+tbody td:first-child {
+  font-weight: 600;
+  color: #1976D2;
+  width: 50px;
+  text-align: center;
+}
+
+/* Actions column */
+tbody td:last-child {
+  white-space: nowrap;
+  width: 140px;
+}
+
+/* Nested Student Table */
+.student-table {
+  width: 100%;
+  border-collapse: collapse;
+  box-shadow: none;
+  border-radius: 6px;
+  overflow: hidden;
+  border: 1px solid #bee3fb;
+}
+
+.student-table thead tr {
+  background: linear-gradient(135deg, #42A5F5, #1E88E5);
+  border-bottom: none;
+}
+
+.student-table thead th {
+  padding: 8px 12px;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+  border-bottom: none;
+}
+
+.student-table thead th:first-child {
+  border-radius: 0;
+}
+
+.student-table thead th:last-child {
+  border-radius: 0;
+}
+
+.student-table tbody td {
+  padding: 8px 12px;
+  font-size: 13px;
+  color: #444;
+  border-bottom: 1px solid #e3f2fd;
+  vertical-align: middle;
+}
+
+.student-table tbody tr:nth-child(even) {
+  background-color: #f0f8ff;
+}
+
+.student-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.student-table tbody tr:hover {
+  background-color: #daeffe;
+}
+
+.no-students {
+  color: #aaa;
+  font-style: italic;
+  font-size: 13px;
+  background-color: #fafafa;
+  padding: 6px 10px;
+  border-radius: 4px;
+  border: 1px dashed #ddd;
+  display: inline-block;
+}
+
+.no-data {
+  text-align: center;
+  color: #aaa;
+  font-style: italic;
+  padding: 30px;
+  font-size: 15px;
+}

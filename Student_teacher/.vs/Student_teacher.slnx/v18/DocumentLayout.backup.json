@@ -1,0 +1,492 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\krupa\\Downloads\\Student_teacher\\Student_teacher\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0D3FA4CB-CCD8-FF0A-961F-20A4EEB085AF}|Student_teacher\\Student_teacher.csproj|c:\\users\\krupa\\downloads\\student_teacher\\student_teacher\\student_teacher\\controllers\\teachercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D3FA4CB-CCD8-FF0A-961F-20A4EEB085AF}|Student_teacher\\Student_teacher.csproj|solutionrelative:student_teacher\\controllers\\teachercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D3FA4CB-CCD8-FF0A-961F-20A4EEB085AF}|Student_teacher\\Student_teacher.csproj|c:\\users\\krupa\\downloads\\student_teacher\\student_teacher\\student_teacher\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D3FA4CB-CCD8-FF0A-961F-20A4EEB085AF}|Student_teacher\\Student_teacher.csproj|solutionrelative:student_teacher\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D3FA4CB-CCD8-FF0A-961F-20A4EEB085AF}|Student_teacher\\Student_teacher.csproj|c:\\users\\krupa\\downloads\\student_teacher\\student_teacher\\student_teacher\\application\\handler\\getstudentqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D3FA4CB-CCD8-FF0A-961F-20A4EEB085AF}|Student_teacher\\Student_teacher.csproj|solutionrelative:student_teacher\\application\\handler\\getstudentqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D3FA4CB-CCD8-FF0A-961F-20A4EEB085AF}|Student_teacher\\Student_teacher.csproj|c:\\users\\krupa\\downloads\\student_teacher\\student_teacher\\student_teacher\\application\\interface\\istudentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D3FA4CB-CCD8-FF0A-961F-20A4EEB085AF}|Student_teacher\\Student_teacher.csproj|solutionrelative:student_teacher\\application\\interface\\istudentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D3FA4CB-CCD8-FF0A-961F-20A4EEB085AF}|Student_teacher\\Student_teacher.csproj|c:\\users\\krupa\\downloads\\student_teacher\\student_teacher\\student_teacher\\infrastructure\\repositories\\studentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D3FA4CB-CCD8-FF0A-961F-20A4EEB085AF}|Student_teacher\\Student_teacher.csproj|solutionrelative:student_teacher\\infrastructure\\repositories\\studentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D3FA4CB-CCD8-FF0A-961F-20A4EEB085AF}|Student_teacher\\Student_teacher.csproj|c:\\users\\krupa\\downloads\\student_teacher\\student_teacher\\student_teacher\\application\\queries\\getstudentsquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D3FA4CB-CCD8-FF0A-961F-20A4EEB085AF}|Student_teacher\\Student_teacher.csproj|solutionrelative:student_teacher\\application\\queries\\getstudentsquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D3FA4CB-CCD8-FF0A-961F-20A4EEB085AF}|Student_teacher\\Student_teacher.csproj|c:\\users\\krupa\\downloads\\student_teacher\\student_teacher\\student_teacher\\application\\dto\\studentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D3FA4CB-CCD8-FF0A-961F-20A4EEB085AF}|Student_teacher\\Student_teacher.csproj|solutionrelative:student_teacher\\application\\dto\\studentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D3FA4CB-CCD8-FF0A-961F-20A4EEB085AF}|Student_teacher\\Student_teacher.csproj|c:\\users\\krupa\\downloads\\student_teacher\\student_teacher\\student_teacher\\domain\\entities\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D3FA4CB-CCD8-FF0A-961F-20A4EEB085AF}|Student_teacher\\Student_teacher.csproj|solutionrelative:student_teacher\\domain\\entities\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D3FA4CB-CCD8-FF0A-961F-20A4EEB085AF}|Student_teacher\\Student_teacher.csproj|c:\\users\\krupa\\downloads\\student_teacher\\student_teacher\\student_teacher\\domain\\entities\\teacher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D3FA4CB-CCD8-FF0A-961F-20A4EEB085AF}|Student_teacher\\Student_teacher.csproj|solutionrelative:student_teacher\\domain\\entities\\teacher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D3FA4CB-CCD8-FF0A-961F-20A4EEB085AF}|Student_teacher\\Student_teacher.csproj|c:\\users\\krupa\\downloads\\student_teacher\\student_teacher\\student_teacher\\application\\dto\\teacherdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D3FA4CB-CCD8-FF0A-961F-20A4EEB085AF}|Student_teacher\\Student_teacher.csproj|solutionrelative:student_teacher\\application\\dto\\teacherdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D3FA4CB-CCD8-FF0A-961F-20A4EEB085AF}|Student_teacher\\Student_teacher.csproj|c:\\users\\krupa\\downloads\\student_teacher\\student_teacher\\student_teacher\\application\\handler\\getteacherbyidqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D3FA4CB-CCD8-FF0A-961F-20A4EEB085AF}|Student_teacher\\Student_teacher.csproj|solutionrelative:student_teacher\\application\\handler\\getteacherbyidqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D3FA4CB-CCD8-FF0A-961F-20A4EEB085AF}|Student_teacher\\Student_teacher.csproj|c:\\users\\krupa\\downloads\\student_teacher\\student_teacher\\student_teacher\\application\\handler\\createteachercommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D3FA4CB-CCD8-FF0A-961F-20A4EEB085AF}|Student_teacher\\Student_teacher.csproj|solutionrelative:student_teacher\\application\\handler\\createteachercommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D3FA4CB-CCD8-FF0A-961F-20A4EEB085AF}|Student_teacher\\Student_teacher.csproj|c:\\users\\krupa\\downloads\\student_teacher\\student_teacher\\student_teacher\\application\\handler\\updatestudentcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D3FA4CB-CCD8-FF0A-961F-20A4EEB085AF}|Student_teacher\\Student_teacher.csproj|solutionrelative:student_teacher\\application\\handler\\updatestudentcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D3FA4CB-CCD8-FF0A-961F-20A4EEB085AF}|Student_teacher\\Student_teacher.csproj|c:\\users\\krupa\\downloads\\student_teacher\\student_teacher\\student_teacher\\application\\handler\\createstudentcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D3FA4CB-CCD8-FF0A-961F-20A4EEB085AF}|Student_teacher\\Student_teacher.csproj|solutionrelative:student_teacher\\application\\handler\\createstudentcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D3FA4CB-CCD8-FF0A-961F-20A4EEB085AF}|Student_teacher\\Student_teacher.csproj|c:\\users\\krupa\\downloads\\student_teacher\\student_teacher\\student_teacher\\application\\handler\\updateteachercommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D3FA4CB-CCD8-FF0A-961F-20A4EEB085AF}|Student_teacher\\Student_teacher.csproj|solutionrelative:student_teacher\\application\\handler\\updateteachercommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D3FA4CB-CCD8-FF0A-961F-20A4EEB085AF}|Student_teacher\\Student_teacher.csproj|c:\\users\\krupa\\downloads\\student_teacher\\student_teacher\\student_teacher\\application\\handler\\getteacherqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D3FA4CB-CCD8-FF0A-961F-20A4EEB085AF}|Student_teacher\\Student_teacher.csproj|solutionrelative:student_teacher\\application\\handler\\getteacherqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D3FA4CB-CCD8-FF0A-961F-20A4EEB085AF}|Student_teacher\\Student_teacher.csproj|c:\\users\\krupa\\downloads\\student_teacher\\student_teacher\\student_teacher\\application\\command\\updateteachercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D3FA4CB-CCD8-FF0A-961F-20A4EEB085AF}|Student_teacher\\Student_teacher.csproj|solutionrelative:student_teacher\\application\\command\\updateteachercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D3FA4CB-CCD8-FF0A-961F-20A4EEB085AF}|Student_teacher\\Student_teacher.csproj|c:\\users\\krupa\\downloads\\student_teacher\\student_teacher\\student_teacher\\application\\command\\updatestudentcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D3FA4CB-CCD8-FF0A-961F-20A4EEB085AF}|Student_teacher\\Student_teacher.csproj|solutionrelative:student_teacher\\application\\command\\updatestudentcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D3FA4CB-CCD8-FF0A-961F-20A4EEB085AF}|Student_teacher\\Student_teacher.csproj|c:\\users\\krupa\\downloads\\student_teacher\\student_teacher\\student_teacher\\application\\command\\createteachercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D3FA4CB-CCD8-FF0A-961F-20A4EEB085AF}|Student_teacher\\Student_teacher.csproj|solutionrelative:student_teacher\\application\\command\\createteachercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D3FA4CB-CCD8-FF0A-961F-20A4EEB085AF}|Student_teacher\\Student_teacher.csproj|c:\\users\\krupa\\downloads\\student_teacher\\student_teacher\\student_teacher\\application\\command\\createstudentcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D3FA4CB-CCD8-FF0A-961F-20A4EEB085AF}|Student_teacher\\Student_teacher.csproj|solutionrelative:student_teacher\\application\\command\\createstudentcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D3FA4CB-CCD8-FF0A-961F-20A4EEB085AF}|Student_teacher\\Student_teacher.csproj|c:\\users\\krupa\\downloads\\student_teacher\\student_teacher\\student_teacher\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D3FA4CB-CCD8-FF0A-961F-20A4EEB085AF}|Student_teacher\\Student_teacher.csproj|solutionrelative:student_teacher\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D3FA4CB-CCD8-FF0A-961F-20A4EEB085AF}|Student_teacher\\Student_teacher.csproj|c:\\users\\krupa\\downloads\\student_teacher\\student_teacher\\student_teacher\\application\\handler\\deletestudentcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D3FA4CB-CCD8-FF0A-961F-20A4EEB085AF}|Student_teacher\\Student_teacher.csproj|solutionrelative:student_teacher\\application\\handler\\deletestudentcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D3FA4CB-CCD8-FF0A-961F-20A4EEB085AF}|Student_teacher\\Student_teacher.csproj|c:\\users\\krupa\\downloads\\student_teacher\\student_teacher\\student_teacher\\application\\handler\\getstudentbyidqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D3FA4CB-CCD8-FF0A-961F-20A4EEB085AF}|Student_teacher\\Student_teacher.csproj|solutionrelative:student_teacher\\application\\handler\\getstudentbyidqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D3FA4CB-CCD8-FF0A-961F-20A4EEB085AF}|Student_teacher\\Student_teacher.csproj|c:\\users\\krupa\\downloads\\student_teacher\\student_teacher\\student_teacher\\application\\queries\\getteacherbyidquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D3FA4CB-CCD8-FF0A-961F-20A4EEB085AF}|Student_teacher\\Student_teacher.csproj|solutionrelative:student_teacher\\application\\queries\\getteacherbyidquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D3FA4CB-CCD8-FF0A-961F-20A4EEB085AF}|Student_teacher\\Student_teacher.csproj|c:\\users\\krupa\\downloads\\student_teacher\\student_teacher\\student_teacher\\application\\queries\\getstudentbyidquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D3FA4CB-CCD8-FF0A-961F-20A4EEB085AF}|Student_teacher\\Student_teacher.csproj|solutionrelative:student_teacher\\application\\queries\\getstudentbyidquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D3FA4CB-CCD8-FF0A-961F-20A4EEB085AF}|Student_teacher\\Student_teacher.csproj|c:\\users\\krupa\\downloads\\student_teacher\\student_teacher\\student_teacher\\application\\interface\\iteacherrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D3FA4CB-CCD8-FF0A-961F-20A4EEB085AF}|Student_teacher\\Student_teacher.csproj|solutionrelative:student_teacher\\application\\interface\\iteacherrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D3FA4CB-CCD8-FF0A-961F-20A4EEB085AF}|Student_teacher\\Student_teacher.csproj|c:\\users\\krupa\\downloads\\student_teacher\\student_teacher\\student_teacher\\application\\queries\\getteachersquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D3FA4CB-CCD8-FF0A-961F-20A4EEB085AF}|Student_teacher\\Student_teacher.csproj|solutionrelative:student_teacher\\application\\queries\\getteachersquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D3FA4CB-CCD8-FF0A-961F-20A4EEB085AF}|Student_teacher\\Student_teacher.csproj|c:\\users\\krupa\\downloads\\student_teacher\\student_teacher\\student_teacher\\infrastructure\\repositories\\teacherrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D3FA4CB-CCD8-FF0A-961F-20A4EEB085AF}|Student_teacher\\Student_teacher.csproj|solutionrelative:student_teacher\\infrastructure\\repositories\\teacherrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D3FA4CB-CCD8-FF0A-961F-20A4EEB085AF}|Student_teacher\\Student_teacher.csproj|c:\\users\\krupa\\downloads\\student_teacher\\student_teacher\\student_teacher\\application\\handler\\deleteteachercommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D3FA4CB-CCD8-FF0A-961F-20A4EEB085AF}|Student_teacher\\Student_teacher.csproj|solutionrelative:student_teacher\\application\\handler\\deleteteachercommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TeacherController.cs",
+              "DocumentMoniker": "C:\\Users\\krupa\\Downloads\\Student_teacher\\Student_teacher\\Student_teacher\\Controllers\\TeacherController.cs",
+              "RelativeDocumentMoniker": "Student_teacher\\Controllers\\TeacherController.cs",
+              "ToolTip": "C:\\Users\\krupa\\Downloads\\Student_teacher\\Student_teacher\\Student_teacher\\Controllers\\TeacherController.cs",
+              "RelativeToolTip": "Student_teacher\\Controllers\\TeacherController.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAYwDIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T18:33:41.397Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "StudentController.cs",
+              "DocumentMoniker": "C:\\Users\\krupa\\Downloads\\Student_teacher\\Student_teacher\\Student_teacher\\Controllers\\StudentController.cs",
+              "RelativeDocumentMoniker": "Student_teacher\\Controllers\\StudentController.cs",
+              "ToolTip": "C:\\Users\\krupa\\Downloads\\Student_teacher\\Student_teacher\\Student_teacher\\Controllers\\StudentController.cs",
+              "RelativeToolTip": "Student_teacher\\Controllers\\StudentController.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAQwBcAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T18:33:45.931Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "UpdateTeacherCommandHandler.cs",
+              "DocumentMoniker": "C:\\Users\\krupa\\Downloads\\Student_teacher\\Student_teacher\\Student_teacher\\Application\\Handler\\UpdateTeacherCommandHandler.cs",
+              "RelativeDocumentMoniker": "Student_teacher\\Application\\Handler\\UpdateTeacherCommandHandler.cs",
+              "ToolTip": "C:\\Users\\krupa\\Downloads\\Student_teacher\\Student_teacher\\Student_teacher\\Application\\Handler\\UpdateTeacherCommandHandler.cs",
+              "RelativeToolTip": "Student_teacher\\Application\\Handler\\UpdateTeacherCommandHandler.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAwwCgAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T20:08:06.269Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "StudentDto.cs",
+              "DocumentMoniker": "C:\\Users\\krupa\\Downloads\\Student_teacher\\Student_teacher\\Student_teacher\\Application\\Dto\\StudentDto.cs",
+              "RelativeDocumentMoniker": "Student_teacher\\Application\\Dto\\StudentDto.cs",
+              "ToolTip": "C:\\Users\\krupa\\Downloads\\Student_teacher\\Student_teacher\\Student_teacher\\Application\\Dto\\StudentDto.cs",
+              "RelativeToolTip": "Student_teacher\\Application\\Dto\\StudentDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T21:24:29.24Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "TeacherDto.cs",
+              "DocumentMoniker": "C:\\Users\\krupa\\Downloads\\Student_teacher\\Student_teacher\\Student_teacher\\Application\\Dto\\TeacherDto.cs",
+              "RelativeDocumentMoniker": "Student_teacher\\Application\\Dto\\TeacherDto.cs",
+              "ToolTip": "C:\\Users\\krupa\\Downloads\\Student_teacher\\Student_teacher\\Student_teacher\\Application\\Dto\\TeacherDto.cs",
+              "RelativeToolTip": "Student_teacher\\Application\\Dto\\TeacherDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAwAYAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T21:24:55.339Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\krupa\\Downloads\\Student_teacher\\Student_teacher\\Student_teacher\\Domain\\Entities\\Student.cs",
+              "RelativeDocumentMoniker": "Student_teacher\\Domain\\Entities\\Student.cs",
+              "ToolTip": "C:\\Users\\krupa\\Downloads\\Student_teacher\\Student_teacher\\Student_teacher\\Domain\\Entities\\Student.cs",
+              "RelativeToolTip": "Student_teacher\\Domain\\Entities\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwA4AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T08:32:54.006Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Teacher.cs",
+              "DocumentMoniker": "C:\\Users\\krupa\\Downloads\\Student_teacher\\Student_teacher\\Student_teacher\\Domain\\Entities\\Teacher.cs",
+              "RelativeDocumentMoniker": "Student_teacher\\Domain\\Entities\\Teacher.cs",
+              "ToolTip": "C:\\Users\\krupa\\Downloads\\Student_teacher\\Student_teacher\\Student_teacher\\Domain\\Entities\\Teacher.cs",
+              "RelativeToolTip": "Student_teacher\\Domain\\Entities\\Teacher.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAowAwAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T08:32:59.165Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "GetStudentQueryHandler.cs",
+              "DocumentMoniker": "C:\\Users\\krupa\\Downloads\\Student_teacher\\Student_teacher\\Student_teacher\\Application\\Handler\\GetStudentQueryHandler.cs",
+              "RelativeDocumentMoniker": "Student_teacher\\Application\\Handler\\GetStudentQueryHandler.cs",
+              "ToolTip": "C:\\Users\\krupa\\Downloads\\Student_teacher\\Student_teacher\\Student_teacher\\Application\\Handler\\GetStudentQueryHandler.cs",
+              "RelativeToolTip": "Student_teacher\\Application\\Handler\\GetStudentQueryHandler.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABsAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T20:13:30.075Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IstudentRepository.cs",
+              "DocumentMoniker": "C:\\Users\\krupa\\Downloads\\Student_teacher\\Student_teacher\\Student_teacher\\Application\\Interface\\IstudentRepository.cs",
+              "RelativeDocumentMoniker": "Student_teacher\\Application\\Interface\\IstudentRepository.cs",
+              "ToolTip": "C:\\Users\\krupa\\Downloads\\Student_teacher\\Student_teacher\\Student_teacher\\Application\\Interface\\IstudentRepository.cs",
+              "RelativeToolTip": "Student_teacher\\Application\\Interface\\IstudentRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T20:18:16.552Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "StudentRepository.cs",
+              "DocumentMoniker": "C:\\Users\\krupa\\Downloads\\Student_teacher\\Student_teacher\\Student_teacher\\Infrastructure\\Repositories\\StudentRepository.cs",
+              "RelativeDocumentMoniker": "Student_teacher\\Infrastructure\\Repositories\\StudentRepository.cs",
+              "ToolTip": "C:\\Users\\krupa\\Downloads\\Student_teacher\\Student_teacher\\Student_teacher\\Infrastructure\\Repositories\\StudentRepository.cs",
+              "RelativeToolTip": "Student_teacher\\Infrastructure\\Repositories\\StudentRepository.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAACsAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T20:19:13.765Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "GetStudentsQuery.cs",
+              "DocumentMoniker": "C:\\Users\\krupa\\Downloads\\Student_teacher\\Student_teacher\\Student_teacher\\Application\\Queries\\GetStudentsQuery.cs",
+              "RelativeDocumentMoniker": "Student_teacher\\Application\\Queries\\GetStudentsQuery.cs",
+              "ToolTip": "C:\\Users\\krupa\\Downloads\\Student_teacher\\Student_teacher\\Student_teacher\\Application\\Queries\\GetStudentsQuery.cs",
+              "RelativeToolTip": "Student_teacher\\Application\\Queries\\GetStudentsQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T07:08:45.61Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CreateTeacherCommandHandler.cs",
+              "DocumentMoniker": "C:\\Users\\krupa\\Downloads\\Student_teacher\\Student_teacher\\Student_teacher\\Application\\Handler\\CreateTeacherCommandHandler.cs",
+              "RelativeDocumentMoniker": "Student_teacher\\Application\\Handler\\CreateTeacherCommandHandler.cs",
+              "ToolTip": "C:\\Users\\krupa\\Downloads\\Student_teacher\\Student_teacher\\Student_teacher\\Application\\Handler\\CreateTeacherCommandHandler.cs",
+              "RelativeToolTip": "Student_teacher\\Application\\Handler\\CreateTeacherCommandHandler.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAowBoAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T20:05:26.369Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "UpdateStudentCommandHandler.cs",
+              "DocumentMoniker": "C:\\Users\\krupa\\Downloads\\Student_teacher\\Student_teacher\\Student_teacher\\Application\\Handler\\UpdateStudentCommandHandler.cs",
+              "RelativeDocumentMoniker": "Student_teacher\\Application\\Handler\\UpdateStudentCommandHandler.cs",
+              "ToolTip": "C:\\Users\\krupa\\Downloads\\Student_teacher\\Student_teacher\\Student_teacher\\Application\\Handler\\UpdateStudentCommandHandler.cs",
+              "RelativeToolTip": "Student_teacher\\Application\\Handler\\UpdateStudentCommandHandler.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAcwDIAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T20:07:13.395Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "GetTeacherByIdQueryHandler.cs",
+              "DocumentMoniker": "C:\\Users\\krupa\\Downloads\\Student_teacher\\Student_teacher\\Student_teacher\\Application\\Handler\\GetTeacherByIdQueryHandler.cs",
+              "RelativeDocumentMoniker": "Student_teacher\\Application\\Handler\\GetTeacherByIdQueryHandler.cs",
+              "ToolTip": "C:\\Users\\krupa\\Downloads\\Student_teacher\\Student_teacher\\Student_teacher\\Application\\Handler\\GetTeacherByIdQueryHandler.cs",
+              "RelativeToolTip": "Student_teacher\\Application\\Handler\\GetTeacherByIdQueryHandler.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAIA9wB4AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T20:16:18.733Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "GetTeacherQueryHandler.cs",
+              "DocumentMoniker": "C:\\Users\\krupa\\Downloads\\Student_teacher\\Student_teacher\\Student_teacher\\Application\\Handler\\GetTeacherQueryHandler.cs",
+              "RelativeDocumentMoniker": "Student_teacher\\Application\\Handler\\GetTeacherQueryHandler.cs",
+              "ToolTip": "C:\\Users\\krupa\\Downloads\\Student_teacher\\Student_teacher\\Student_teacher\\Application\\Handler\\GetTeacherQueryHandler.cs",
+              "RelativeToolTip": "Student_teacher\\Application\\Handler\\GetTeacherQueryHandler.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAIA9wBwAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T20:14:31.108Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CreateStudentCommandHandler.cs",
+              "DocumentMoniker": "C:\\Users\\krupa\\Downloads\\Student_teacher\\Student_teacher\\Student_teacher\\Application\\Handler\\CreateStudentCommandHandler.cs",
+              "RelativeDocumentMoniker": "Student_teacher\\Application\\Handler\\CreateStudentCommandHandler.cs",
+              "ToolTip": "C:\\Users\\krupa\\Downloads\\Student_teacher\\Student_teacher\\Student_teacher\\Application\\Handler\\CreateStudentCommandHandler.cs",
+              "RelativeToolTip": "Student_teacher\\Application\\Handler\\CreateStudentCommandHandler.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAgwCAAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T20:03:55.839Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "UpdateStudentCommand.cs",
+              "DocumentMoniker": "C:\\Users\\krupa\\Downloads\\Student_teacher\\Student_teacher\\Student_teacher\\Application\\Command\\UpdateStudentCommand.cs",
+              "RelativeDocumentMoniker": "Student_teacher\\Application\\Command\\UpdateStudentCommand.cs",
+              "ToolTip": "C:\\Users\\krupa\\Downloads\\Student_teacher\\Student_teacher\\Student_teacher\\Application\\Command\\UpdateStudentCommand.cs",
+              "RelativeToolTip": "Student_teacher\\Application\\Command\\UpdateStudentCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T21:51:30.288Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "UpdateTeacherCommand.cs",
+              "DocumentMoniker": "C:\\Users\\krupa\\Downloads\\Student_teacher\\Student_teacher\\Student_teacher\\Application\\Command\\UpdateTeacherCommand.cs",
+              "RelativeDocumentMoniker": "Student_teacher\\Application\\Command\\UpdateTeacherCommand.cs",
+              "ToolTip": "C:\\Users\\krupa\\Downloads\\Student_teacher\\Student_teacher\\Student_teacher\\Application\\Command\\UpdateTeacherCommand.cs",
+              "RelativeToolTip": "Student_teacher\\Application\\Command\\UpdateTeacherCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T21:56:51.944Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "CreateTeacherCommand.cs",
+              "DocumentMoniker": "C:\\Users\\krupa\\Downloads\\Student_teacher\\Student_teacher\\Student_teacher\\Application\\Command\\CreateTeacherCommand.cs",
+              "RelativeDocumentMoniker": "Student_teacher\\Application\\Command\\CreateTeacherCommand.cs",
+              "ToolTip": "C:\\Users\\krupa\\Downloads\\Student_teacher\\Student_teacher\\Student_teacher\\Application\\Command\\CreateTeacherCommand.cs",
+              "RelativeToolTip": "Student_teacher\\Application\\Command\\CreateTeacherCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T21:54:41.665Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "CreateStudentCommand.cs",
+              "DocumentMoniker": "C:\\Users\\krupa\\Downloads\\Student_teacher\\Student_teacher\\Student_teacher\\Application\\Command\\CreateStudentCommand.cs",
+              "RelativeDocumentMoniker": "Student_teacher\\Application\\Command\\CreateStudentCommand.cs",
+              "ToolTip": "C:\\Users\\krupa\\Downloads\\Student_teacher\\Student_teacher\\Student_teacher\\Application\\Command\\CreateStudentCommand.cs",
+              "RelativeToolTip": "Student_teacher\\Application\\Command\\CreateStudentCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T22:02:39.892Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "DeleteStudentCommandHandler.cs",
+              "DocumentMoniker": "C:\\Users\\krupa\\Downloads\\Student_teacher\\Student_teacher\\Student_teacher\\Application\\Handler\\DeleteStudentCommandHandler.cs",
+              "RelativeDocumentMoniker": "Student_teacher\\Application\\Handler\\DeleteStudentCommandHandler.cs",
+              "ToolTip": "C:\\Users\\krupa\\Downloads\\Student_teacher\\Student_teacher\\Student_teacher\\Application\\Handler\\DeleteStudentCommandHandler.cs",
+              "RelativeToolTip": "Student_teacher\\Application\\Handler\\DeleteStudentCommandHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T20:06:29.887Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\krupa\\Downloads\\Student_teacher\\Student_teacher\\Student_teacher\\Program.cs",
+              "RelativeDocumentMoniker": "Student_teacher\\Program.cs",
+              "ToolTip": "C:\\Users\\krupa\\Downloads\\Student_teacher\\Student_teacher\\Student_teacher\\Program.cs",
+              "RelativeToolTip": "Student_teacher\\Program.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAwwD4AAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T21:15:27.031Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "GetStudentByIdQueryHandler.cs",
+              "DocumentMoniker": "C:\\Users\\krupa\\Downloads\\Student_teacher\\Student_teacher\\Student_teacher\\Application\\Handler\\GetStudentByIdQueryHandler.cs",
+              "RelativeDocumentMoniker": "Student_teacher\\Application\\Handler\\GetStudentByIdQueryHandler.cs",
+              "ToolTip": "C:\\Users\\krupa\\Downloads\\Student_teacher\\Student_teacher\\Student_teacher\\Application\\Handler\\GetStudentByIdQueryHandler.cs",
+              "RelativeToolTip": "Student_teacher\\Application\\Handler\\GetStudentByIdQueryHandler.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAWwB4AAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T20:15:51.399Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "GetTeacherByIdQuery.cs",
+              "DocumentMoniker": "C:\\Users\\krupa\\Downloads\\Student_teacher\\Student_teacher\\Student_teacher\\Application\\Queries\\GetTeacherByIdQuery.cs",
+              "RelativeDocumentMoniker": "Student_teacher\\Application\\Queries\\GetTeacherByIdQuery.cs",
+              "ToolTip": "C:\\Users\\krupa\\Downloads\\Student_teacher\\Student_teacher\\Student_teacher\\Application\\Queries\\GetTeacherByIdQuery.cs",
+              "RelativeToolTip": "Student_teacher\\Application\\Queries\\GetTeacherByIdQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAYAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T07:21:56.379Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "GetStudentByIdQuery.cs",
+              "DocumentMoniker": "C:\\Users\\krupa\\Downloads\\Student_teacher\\Student_teacher\\Student_teacher\\Application\\Queries\\GetStudentByIdQuery.cs",
+              "RelativeDocumentMoniker": "Student_teacher\\Application\\Queries\\GetStudentByIdQuery.cs",
+              "ToolTip": "C:\\Users\\krupa\\Downloads\\Student_teacher\\Student_teacher\\Student_teacher\\Application\\Queries\\GetStudentByIdQuery.cs",
+              "RelativeToolTip": "Student_teacher\\Application\\Queries\\GetStudentByIdQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T07:52:35.252Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ITeacherRepository.cs",
+              "DocumentMoniker": "C:\\Users\\krupa\\Downloads\\Student_teacher\\Student_teacher\\Student_teacher\\Application\\Interface\\ITeacherRepository.cs",
+              "RelativeDocumentMoniker": "Student_teacher\\Application\\Interface\\ITeacherRepository.cs",
+              "ToolTip": "C:\\Users\\krupa\\Downloads\\Student_teacher\\Student_teacher\\Student_teacher\\Application\\Interface\\ITeacherRepository.cs",
+              "RelativeToolTip": "Student_teacher\\Application\\Interface\\ITeacherRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAgAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T20:20:15.981Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "GetTeachersQuery.cs",
+              "DocumentMoniker": "C:\\Users\\krupa\\Downloads\\Student_teacher\\Student_teacher\\Student_teacher\\Application\\Queries\\GetTeachersQuery.cs",
+              "RelativeDocumentMoniker": "Student_teacher\\Application\\Queries\\GetTeachersQuery.cs",
+              "ToolTip": "C:\\Users\\krupa\\Downloads\\Student_teacher\\Student_teacher\\Student_teacher\\Application\\Queries\\GetTeachersQuery.cs",
+              "RelativeToolTip": "Student_teacher\\Application\\Queries\\GetTeachersQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T07:20:53.885Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "TeacherRepository.cs",
+              "DocumentMoniker": "C:\\Users\\krupa\\Downloads\\Student_teacher\\Student_teacher\\Student_teacher\\Infrastructure\\Repositories\\TeacherRepository.cs",
+              "RelativeDocumentMoniker": "Student_teacher\\Infrastructure\\Repositories\\TeacherRepository.cs",
+              "ToolTip": "C:\\Users\\krupa\\Downloads\\Student_teacher\\Student_teacher\\Student_teacher\\Infrastructure\\Repositories\\TeacherRepository.cs",
+              "RelativeToolTip": "Student_teacher\\Infrastructure\\Repositories\\TeacherRepository.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAjwBgAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T20:20:54.215Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "DeleteTeacherCommandHandler.cs",
+              "DocumentMoniker": "C:\\Users\\krupa\\Downloads\\Student_teacher\\Student_teacher\\Student_teacher\\Application\\Handler\\DeleteTeacherCommandHandler.cs",
+              "RelativeDocumentMoniker": "Student_teacher\\Application\\Handler\\DeleteTeacherCommandHandler.cs",
+              "ToolTip": "C:\\Users\\krupa\\Downloads\\Student_teacher\\Student_teacher\\Student_teacher\\Application\\Handler\\DeleteTeacherCommandHandler.cs",
+              "RelativeToolTip": "Student_teacher\\Application\\Handler\\DeleteTeacherCommandHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T20:06:51.739Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
